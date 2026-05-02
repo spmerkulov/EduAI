@@ -2,49 +2,23 @@
 # Dependencies
 node_modules/
 
-# Build artifacts
-dist/
-build/
-*.o
-*.obj
-
-# Environment variables
+# Environment
 .env
 .env.local
 .env.*
 
-# IDE and editor settings
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
 .vscode/
 .idea/
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Python cache
+# Python
 __pycache__/
 *.pyc
-
-# Package lock files
-package-lock.json
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Browser-sync
-.browser-sync*
-
-# Coverage reports
-coverage/
-htmlcov/
-
-# Vite specific
-.vite/
-
-# TypeScript
-*.tsbuildinfo
+*.pyo
+*.pyd
+.Python
 ```
